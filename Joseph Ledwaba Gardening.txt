@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Joseph Ledwaba Gardening</title>
+<style>
+body{margin:0;font-family:Arial;background:#f0f7ee}
+.header{background:#1b5e20;color:white;text-align:center;padding:25px}
+.hero{width:100%;height:220px;object-fit:cover}
+.container{max-width:600px;margin:auto;padding:15px}
+.services{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+.card{background:white;border-radius:12px;padding:18px;text-align:center;box-shadow:0 2px 8px rgba(0,0,0,.1)}
+.card span{color:#2e7d32;font-weight:bold;font-size:22px}
+.form-card{background:white;border-radius:12px;padding:20px;margin-top:20px}
+input,select{width:100%;padding:12px;border:1px solid #ccc;border-radius:8px;margin-bottom:10px}
+button{width:100%;padding:15px;background:#2e7d32;color:white;border:none;border-radius:10px;font-size:18px;font-weight:bold}
+</style>
+</head>
+<body>
+<div class="header"><h1>🌿 Joseph Ledwaba Gardening</h1><p>Tembisa & Polokwane | 071 126 9885</p></div>
+<img src="https://images.unsplash.com/photo-1558904541-efa843a96f01?w=800&q=80" class="hero">
+<div class="container">
+<h2>Services</h2>
+<div class="services">
+<div class="card"><b>Cut Grass</b><br><span>R200</span></div>
+<div class="card"><b>Clean Garden</b><br><span>R300</span></div>
+<div class="card"><b>Tree Pruning</b><br><span>R400</span></div>
+<div class="card"><b>Full Makeover</b><br><span>R800</span></div>
+</div>
+<div class="form-card">
+<h2>Book Me</h2>
+<input id="n" placeholder="Your Name">
+<input id="p" placeholder="Your Phone">
+<input id="a" placeholder="Your Address">
+<select id="s"><option>Cut Grass - R200</option><option>Clean Garden - R300</option><option>Tree Pruning - R400</option><option>Full Makeover - R800</option></select>
+<input type="date" id="d">
+<button onclick="go()">Book on WhatsApp</button>
+</div>
+<p>Built by Joseph Ledwaba | FNB App Academy 2025 | josephnkata885@gmail.com</p>
+</div>
+<script>
+function go(){
+let m="Hi Joseph, I want to book: "+document.getElementById('s').value+" | Name: "+document.getElementById('n').value+" | Phone: "+document.getElementById('p').value+" | Address: "+document.getElementById('a').value+" | Date: "+document.getElementById('d').value;
+window.open("https://wa.me/27711269885?text="+encodeURIComponent(m));
+}
+</script>
+</body>
+</html>
